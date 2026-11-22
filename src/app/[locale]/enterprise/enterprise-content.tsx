@@ -35,6 +35,7 @@ import { useState } from 'react'
 import { useInView } from 'react-intersection-observer'
 import { Link } from '@/i18n/navigation'
 import { trackEvent } from '@/lib/gtag'
+import { RELAY_FORM_CHALLENGE } from '@/lib/relay'
 
 const DOCS_BASE = 'https://docs.sspwallet.io/enterprise'
 const POLICIES_DOCS = `${DOCS_BASE}/policies`
@@ -154,7 +155,7 @@ function ContactForm() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'x-challenge': 'ssp',
+          'x-challenge': RELAY_FORM_CHALLENGE,
         },
         body: JSON.stringify({
           name: formData.name,

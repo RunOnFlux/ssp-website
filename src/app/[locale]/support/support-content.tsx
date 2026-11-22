@@ -25,6 +25,7 @@ import { useState } from 'react'
 import type { ComponentType, ReactNode, SVGProps } from 'react'
 import { useInView } from 'react-intersection-observer'
 import { Link } from '@/i18n/navigation'
+import { RELAY_FORM_CHALLENGE } from '@/lib/relay'
 
 type FaqCategoryKey = 'gettingStarted' | 'security' | 'technical'
 
@@ -296,7 +297,7 @@ function ContactForm() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'x-challenge': 'ssp',
+          'x-challenge': RELAY_FORM_CHALLENGE,
         },
         body: JSON.stringify(formData),
       })

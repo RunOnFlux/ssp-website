@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { RELAY_FORM_CHALLENGE } from '@/lib/relay'
 
 interface ContactBody {
   name?: string
@@ -18,7 +19,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'x-challenge': 'ssp',
+        'x-challenge': RELAY_FORM_CHALLENGE,
         'x-forwarded-for': forwardedFor,
       },
       body: JSON.stringify(body),
