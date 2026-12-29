@@ -287,8 +287,8 @@ export default async function TermsOfServicePage({
             </h3>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
               "SSP Wallet," "SSP Key," related logos, and branding elements are trademarks of InFlux
-              Technologies Limited. The open source license does not grant rights to use our
-              trademarks without permission.
+              Technologies USA LLC or its licensors. The open source license does not grant rights
+              to use our trademarks without permission.
             </p>
           </section>
 
@@ -897,7 +897,7 @@ export default async function TermsOfServicePage({
               If any provision of these Terms is found to be unenforceable, the remaining provisions
               shall remain in full force and effect. These Terms, together with our Privacy Policy
               and Cookie Policy, constitute the entire agreement between you and InFlux Technologies
-              Limited regarding the Services.
+              USA LLC regarding the Services.
             </p>
           </section>
 
