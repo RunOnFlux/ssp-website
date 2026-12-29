@@ -6,7 +6,7 @@ last_reviewed: 2026-04-28
 
 Terms of Service for the entire SSP Wallet ecosystem — websites, browser
 extension, SSP Key mobile app, SSP Relay, docs, and developer SDKs. Issued
-by InFlux Technologies Limited (UK).
+by InFlux Technologies USA LLC (Delaware, USA).
 
 ## What this page covers
 
@@ -25,7 +25,7 @@ by InFlux Technologies Limited (UK).
 - Comprehensive liability disclaimer — services provided as-is, no
   warranties; explicit no-liability provisions.
 - Indemnification clause favoring InFlux.
-- Governing law: England and Wales (UK jurisdiction). 30-day good-faith
+- Governing law: State of Delaware, USA. 30-day good-faith
   negotiation before formal proceedings.
 - Age restriction: 18+.
 

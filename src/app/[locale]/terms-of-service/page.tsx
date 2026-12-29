@@ -38,7 +38,7 @@ export default async function TermsOfServicePage({
 
         <div className='prose prose-lg dark:prose-invert max-w-none'>
           <p className='mb-8 text-lg text-gray-600 dark:text-gray-400'>
-            {tLegal('lastUpdated', { date: 'July 20, 2025' })}
+            {tLegal('lastUpdated', { date: 'December 29, 2026' })}
           </p>
 
           <section className='mb-8'>
@@ -47,9 +47,9 @@ export default async function TermsOfServicePage({
             </h2>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
               These Terms of Service ("Terms") constitute a legal agreement between you ("User,"
-              "you," or "your") and InFlux Technologies Limited, a company incorporated in the
-              United Kingdom ("Company," "we," "us," or "our"), governing your use of the entire SSP
-              Wallet ecosystem, including but not limited to:
+              "you," or "your") and InFlux Technologies USA LLC, a Delaware limited liability
+              company ("Company," "we," "us," or "our"), governing your use of the entire SSP Wallet
+              ecosystem, including but not limited to:
             </p>
             <ul className='list-disc space-y-2 pl-6 text-gray-600 dark:text-gray-400'>
               <li>
@@ -755,7 +755,7 @@ export default async function TermsOfServicePage({
               14. Indemnification
             </h2>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
-              You agree to indemnify, defend, and hold harmless InFlux Technologies Limited and its
+              You agree to indemnify, defend, and hold harmless InFlux Technologies USA LLC and its
               officers, directors, employees, and affiliates from and against any claims, damages,
               losses, costs, or expenses (including reasonable attorneys' fees) arising from:
             </p>
@@ -796,8 +796,9 @@ export default async function TermsOfServicePage({
               16.1 Governing Law
             </h3>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
-              These Terms shall be governed by and construed in accordance with the laws of England
-              and Wales, without regard to conflict of law principles.
+              These Terms shall be governed by and construed in accordance with the laws of the
+              State of Delaware, USA, without regard to conflict of law principles. If you are a
+              consumer, the mandatory protections of the law where you live still apply.
             </p>
 
             <h3 className='mt-6 mb-3 text-lg font-semibold text-gray-900 dark:text-white'>
@@ -805,7 +806,8 @@ export default async function TermsOfServicePage({
             </h3>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
               Any disputes arising from these Terms or your use of the Services shall be subject to
-              the exclusive jurisdiction of the courts of England and Wales.
+              the exclusive jurisdiction of the state or federal courts located in New Castle
+              County, Delaware, USA.
             </p>
 
             <h3 className='mt-6 mb-3 text-lg font-semibold text-gray-900 dark:text-white'>
@@ -908,7 +910,9 @@ export default async function TermsOfServicePage({
             </p>
             <div className='rounded-lg border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-800'>
               <p className='text-gray-600 dark:text-gray-400'>
-                <strong>InFlux Technologies Limited</strong>
+                <strong>InFlux Technologies USA LLC</strong>
+                <br />
+                8 The Green, Suite B, Dover, Delaware 19901, United States
                 <br />
                 Email: info@sspwallet.io
                 <br />
@@ -949,7 +953,8 @@ export default async function TermsOfServicePage({
                 <strong>Privacy-First:</strong> Minimal data collection with automatic deletion
               </li>
               <li>
-                <strong>UK Law:</strong> Governed by English law with UK jurisdiction
+                <strong>Delaware Law:</strong> Governed by the law of Delaware, USA, with Delaware
+                courts
               </li>
             </ul>
           </div>
