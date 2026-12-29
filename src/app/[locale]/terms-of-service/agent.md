@@ -1,7 +1,7 @@
 ---
 title: SSP Wallet Terms of Service
 url: https://sspwallet.io/terms-of-service
-last_reviewed: 2026-04-28
+last_reviewed: 2026-12-29
 ---
 
 Terms of Service for the entire SSP Wallet ecosystem — websites, browser

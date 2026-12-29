@@ -49,7 +49,7 @@ live in the public repository https://github.com/RunOnFlux/ssp-brand-kit.
 - Naming: always "SSP" in capitals; products are "SSP Wallet" and "SSP Key".
   Tagline: "Secure. Simple. Powerful."
 - The SSP name, logos and product names are trademarks of InFlux Technologies
-  Limited. The assets are not licensed as open source.
+  USA LLC. The assets are not licensed as open source.
 - Brand, press and partnership contact: info@sspwallet.io
 - Page emits BreadcrumbList JSON-LD.
 

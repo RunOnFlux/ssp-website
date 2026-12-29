@@ -1,13 +1,13 @@
 ---
 title: SSP Wallet Cookie Policy
 url: https://sspwallet.io/cookie-policy
-last_reviewed: 2026-04-28
+last_reviewed: 2026-12-29
 ---
 
 Cookie Policy for the sspwallet.io / sspwallet.com website (this policy
 covers only the website — the browser extension and mobile app have
 separate Privacy Policy and Terms of Service coverage). Issued by InFlux
-Technologies Limited (UK).
+Technologies USA LLC (Delaware, USA).
 
 ## What this page covers
 
