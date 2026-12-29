@@ -19,7 +19,8 @@ by InFlux Technologies USA LLC (Delaware, USA).
 - Third-party integrations covered: blockchain networks, RPC providers,
   Onramper, WalletConnect, app stores, QuickSwap and other DEXes — these
   are independently operated and SSP Wallet disclaims liability for them.
-- AGPL-3.0 license; trademarks (SSP Wallet, SSP Key) reserved.
+- AGPL-3.0 license; trademarks (SSP Wallet, SSP Key) of InFlux Technologies USA LLC
+  or its licensors, reserved.
 - Risk disclosures: cryptocurrency volatility, irreversibility, regulatory,
   technical, liquidity, and counterparty risks.
 - Comprehensive liability disclaimer — services provided as-is, no
