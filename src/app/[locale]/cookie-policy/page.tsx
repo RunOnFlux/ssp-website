@@ -37,7 +37,7 @@ export default async function CookiePolicyPage({
 
         <div className='prose prose-lg dark:prose-invert max-w-none'>
           <p className='mb-8 text-lg text-gray-600 dark:text-gray-400'>
-            {tLegal('lastUpdated', { date: 'July 20, 2025' })}
+            {tLegal('lastUpdated', { date: 'December 29, 2026' })}
           </p>
 
           <section className='mb-8'>
@@ -45,7 +45,7 @@ export default async function CookiePolicyPage({
               1. Introduction
             </h2>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
-              This Cookie Policy explains how InFlux Technologies Limited ("we," "us," or "our")
+              This Cookie Policy explains how InFlux Technologies USA LLC ("we," "us," or "our")
               uses cookies and similar technologies on our websites sspwallet.io and sspwallet.com
               ("Website"). This policy should be read alongside our Privacy Policy and Terms of
               Service.
@@ -338,7 +338,9 @@ export default async function CookiePolicyPage({
             </p>
             <div className='rounded-lg border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-800'>
               <p className='text-gray-600 dark:text-gray-400'>
-                <strong>InFlux Technologies Limited</strong>
+                <strong>InFlux Technologies USA LLC</strong>
+                <br />
+                8 The Green, Suite B, Dover, Delaware 19901, United States
                 <br />
                 Email: info@sspwallet.io
                 <br />

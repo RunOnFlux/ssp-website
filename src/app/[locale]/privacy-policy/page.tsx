@@ -38,7 +38,7 @@ export default async function PrivacyPolicyPage({
 
         <div className='prose prose-lg dark:prose-invert max-w-none'>
           <p className='mb-8 text-lg text-gray-600 dark:text-gray-400'>
-            {tLegal('lastUpdated', { date: 'July 20, 2025' })}
+            {tLegal('lastUpdated', { date: 'December 29, 2026' })}
           </p>
 
           <section className='mb-8'>
@@ -46,11 +46,11 @@ export default async function PrivacyPolicyPage({
               1. Introduction
             </h2>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
-              This Privacy Policy ("Policy") describes how InFlux Technologies Limited, a UK company
-              ("we," "us," or "our"), handles information in connection with the SSP Wallet
-              ecosystem, including our websites (sspwallet.io and sspwallet.com), SSP Wallet browser
-              extension, SSP Key mobile application, SSP Relay service, and related services
-              (collectively, the "Services").
+              This Privacy Policy ("Policy") describes how InFlux Technologies USA LLC, a Delaware
+              limited liability company ("we," "us," or "our"), handles information in connection
+              with the SSP Wallet ecosystem, including our websites (sspwallet.io and
+              sspwallet.com), SSP Wallet browser extension, SSP Key mobile application, SSP Relay
+              service, and related services (collectively, the "Services").
             </p>
             <p className='mb-4 text-gray-600 dark:text-gray-400'>
               SSP Wallet is designed with privacy-by-design principles. We are committed to
@@ -377,7 +377,9 @@ export default async function PrivacyPolicyPage({
             </p>
             <div className='rounded-lg border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-800'>
               <p className='text-gray-600 dark:text-gray-400'>
-                <strong>InFlux Technologies Limited</strong>
+                <strong>InFlux Technologies USA LLC</strong>
+                <br />
+                8 The Green, Suite B, Dover, Delaware 19901, United States
                 <br />
                 Email: info@sspwallet.io
                 <br />

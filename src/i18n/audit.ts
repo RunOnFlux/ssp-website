@@ -31,11 +31,11 @@ export const DEFAULT_ALLOW_STRINGS: ReadonlySet<string> = new Set<string>([
   'iOS',
   'Android',
   // Brand company name appearing as legal entity attribution in policy pages
-  // ("InFlux Technologies Limited"). The audit catches the "InFlux Technologies"
+  // ("InFlux Technologies USA LLC"). The audit catches the "InFlux Technologies"
   // multi-word slice; the trailing "Limited" is part of the legal name and never
   // localized.
   'InFlux Technologies',
-  'InFlux Technologies Limited',
+  'InFlux Technologies USA LLC',
 ])
 
 const SKIP_DIRS = new Set(['node_modules', '.next', '.worktrees', '.git'])
