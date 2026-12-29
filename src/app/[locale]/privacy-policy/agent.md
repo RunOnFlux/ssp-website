@@ -1,13 +1,13 @@
 ---
 title: SSP Wallet Privacy Policy
 url: https://sspwallet.io/privacy-policy
-last_reviewed: 2026-04-28
+last_reviewed: 2026-12-29
 ---
 
 Privacy Policy covering the entire SSP Wallet ecosystem — websites
 (sspwallet.io / sspwallet.com), the SSP Wallet browser extension, the SSP
 Key mobile app, and the SSP Relay service. Issued by InFlux Technologies
-Limited (UK).
+USA LLC (Delaware, USA).
 
 ## What this page covers
 
